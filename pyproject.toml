@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sports-analytics-platform"
+version = "0.1.0"
+description = "Standard-library sports analytics: standings, Elo, Poisson predictions, player metrics, reporting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar (AI Engineer)" }]
+dependencies = []
+
+[project.scripts]
+sports-analytics = "sports_analytics.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sports_analytics*"]
