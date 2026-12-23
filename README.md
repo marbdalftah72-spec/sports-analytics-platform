@@ -34,7 +34,7 @@ embedding behind any web framework.
 ## Quick start
 
 ```bash
-cd project97-sports-analytics-platform
+cd sports-analytics-platform
 python -m sports_analytics.cli demo
 python -m sports_analytics.cli standings --demo
 python -m sports_analytics.cli predict --home-attack 1.8 --away-attack 1.2
@@ -78,4 +78,4 @@ MIT — see `LICENSE`.
 
 ![Sports Analytics Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=sports-analytics-platform&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
